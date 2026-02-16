@@ -1,0 +1,29 @@
+body {
+    text-align: center;
+    background-color: coral;
+}
+
+input, button {
+    padding: 5px;
+    margin: 5px;
+}
+
+button {
+    background-color: lightblue;
+}
+
+#listaTodo div {
+    background-color: white;
+    margin: 5px auto;
+    padding: 5px;
+    width: 300px;
+    text-align: left;
+}
+
+
+
+#messaggio {
+    font-size: 20px;
+    color: yellow;
+    margin: 5px;
+}

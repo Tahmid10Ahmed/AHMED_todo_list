@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Mini TODO List</title>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>TODO List</h1>
+    <h3>Lunghezza 3-30</h3>
+
+    <input type="text" id="todoInput" placeholder="Scrivi una cosa da fare">
+    <input type="date" id="todoData">
+    <button onclick="aggiungiVoce()">Aggiungi</button>
+    <div id="totale">Totale attività: 0</div>
+    <div id="completate">Completate: 0</div>
+    <div id="nonCompletate">Da completare: 0</div>
+   
+
+    <div id="messaggio"></div>
+
+
+    <button onclick="mostraTutte()">Mostra tutte</button>
+    <button onclick="mostraCompletate()">Solo completate</button>
+    <button onclick="mostraNonCompletate()">Solo non completate</button> <BR>
+     <button onclick="ordinaPerInserimento()">Ordina per inserimento</button>
+    <button onclick="ordinaPerData()">Ordina per data</button> <BR>
+    <button onclick="ripristinaUltima()">Ripristina ultima task</button>
+
+    
+
+
+    <div id="listaTodo"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
